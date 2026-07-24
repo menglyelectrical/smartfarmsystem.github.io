@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <title>Smart irrgation system in the farm</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="app-container">
+    <header class="header">
+      <h1>MENGLY Technically&Technology</h1>
+      <div id="statusBadge" class="status-badge connecting">
+        <span class="status-dot"></span>
+        <span id="statusText">Checking Connection...</span>
+      </div>
+    </header>
+
+    <main class="controls-grid">
+      <!-- Relay 1 Card -->
+      <section class="card">
+        <div class="card-header">
+          <h2>Relay 1</h2>
+          <span class="card-subtitle">Momentary (Hold to ON)</span>
+        </div>
+        <button 
+          id="btnRelay1" 
+          class="momentary-btn btn-blue" 
+          aria-label="Hold to turn Relay 1 ON"
+        >
+          <span class="btn-ripple-container"></span>
+          <span class="btn-text">Buton ON</span>
+        </button>
+      </section>
+
+      <!-- Relay 2 Card -->
+      <section class="card">
+        <div class="card-header">
+          <h2>Relay 2</h2>
+          <span class="card-subtitle">Momentary (Hold to ON)</span>
+        </div>
+        <button 
+          id="btnRelay2" 
+          class="momentary-btn btn-green" 
+          aria-label="Hold to turn Relay 2 ON"
+        >
+          <span class="btn-ripple-container"></span>
+          <span class="btn-text">Button OFF</span>
+        </button>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Target IP: <code>192.168.4.1</code> | Access Point Mode</p>
+      <p1>Create by Mengly Electrical</p1>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
